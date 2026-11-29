@@ -60,6 +60,8 @@ bool mission_pos_cruise(float x, float y, float z, float target_yaw, float error
 		mission_pos_cruise_flag = true;
 	}
 	setpoint_raw.type_mask = /*1 + 2 + 4 */ +8 + 16 + 32 + 64 + 128 + 256 + 512 /*+ 1024 */ + 2048;
+	//掩码的相关内容！
+	
 	setpoint_raw.coordinate_frame = 1;
 	setpoint_raw.position.x = x + init_position_x_take_off;
 	setpoint_raw.position.y = y + init_position_y_take_off;
