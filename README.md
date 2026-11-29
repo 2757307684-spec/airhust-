@@ -10,9 +10,9 @@
 | **第二关** | MAVROS 状态与指令、圆周轨迹、里程计反馈、异常处理 | [**template.cpp**](code_stage2/template%202/src/template.cpp) | [template.h](code_stage2/template%202/include/template.h) · [参数 YAML](code_stage2/template%202/config/template.yaml) · [第二关问答](code_stage2/README.md) |
 | **第三关** | 点云处理、人工势场法、机体系到 ENU 坐标变换 | [**avoidance.h**](code_stage3/template/include/avoidance.h) | [avoidance.cpp](code_stage3/mission/src/avoidance.cpp) · [避障参数](code_stage3/mission/config/avoidance.yaml) · [第三关问答](code_stage3/README.md) |
 
-## 个人展示时的阅读顺序（约 4–5 分钟）
+## 个人展示时的阅读顺序
 
-### 第一关｜ROS 基础通信（约 45 秒）
+### 第一关｜ROS 基础通信
 
 打开 [flight_node.cpp](code_stage1/drone_bringup/src/flight_node.cpp)：
 
@@ -20,7 +20,7 @@
 - **第 24–28、35–42 行**：设置 1.5 m 目标高度，障碍距离小于 0.5 m 时修改目标高度；更新时间戳、发布设定点、处理回调。
 - 解释：`subscribe` 注册回调、`spinOnce` 处理回调、`publish` 发出设定点；`advertise(...,10)` 的 10 是队列长度，`Rate(10.0)` 才是期望 10 Hz。
 
-### 第二关｜MAVROS 通信与绕圈任务（约 2 分钟）
+### 第二关｜MAVROS 通信与绕圈任务
 
 打开 [template.cpp](code_stage2/template%202/src/template.cpp)：
 
@@ -32,7 +32,7 @@
 
 需要解释回调或位置目标时，再打开 [template.h](code_stage2/template%202/include/template.h)：**第 18–48 行**是状态及里程计回调，**第 54–79 行**是位置目标函数和 `type_mask`。
 
-### 第三关｜人工势场法与调试（约 1 分 45 秒）
+### 第三关｜人工势场法与调试
 
 先打开 [avoidance.cpp](code_stage3/mission/src/avoidance.cpp)：
 
