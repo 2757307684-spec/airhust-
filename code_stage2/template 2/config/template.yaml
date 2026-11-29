@@ -1,0 +1,8 @@
+err_max: 0.15
+if_debug: 1
+
+# Example-only circle parameters; validate in an isolated simulator first.
+circle_radius: 1.0       # m
+circle_period: 30.0      # s
+circle_lookahead: 0.30   # rad
+circle_timeout: 90.0     # s
